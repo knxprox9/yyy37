@@ -6,6 +6,8 @@ import { SiVisa, SiMastercard, SiGoogleplay, SiRoblox } from 'react-icons/si';
 
 import ToggleButton from './ToggleButton';
 
+const FALLBACK_IMG = 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8Xw8AAukB9XYfN6sAAAAASUVORK5CYII=';
+
 // بيانات الخدمات المتاحة (ليست وسائل دفع)
 const SERVICES = [
   { id: 'visa', name: 'Visa', content: 'VISA', type: 'text' },
